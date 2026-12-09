@@ -3,7 +3,7 @@
  "package": "aioclamd",
  "version": "1.0.0",
  "title": "مكتبة aioclamd للغة APL",
- "description": "مكتبة aioclamd للغة APL. كلمات عربية للغة APL تلف حزمة aioclamd.",
+ "description": "فحص الفيروسات عبر ClamAV بشكل غير متزامن بأسماء عربية: الاتصال بالخدمة وفحص الملفات.",
  "entry": "aioclamd_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
