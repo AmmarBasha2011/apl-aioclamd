@@ -1,20 +1,20 @@
 {
-  "name": "aioclamd",
-  "package": "aioclamd",
-  "version": "1.0.0",
-  "title": "مكتبة aioclamd — مكتبة aioclamd للغة APL للغة APL",
-  "description": "مكتبة aioclamd للغة APL. كلمات عربية للغة APL تلف حزمة aioclamd.",
-  "entry": "aioclamd_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aioclamd"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aioclamd"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aioclamd"
+ "name": "aioclamd",
+ "package": "aioclamd",
+ "version": "1.0.0",
+ "title": "مكتبة aioclamd للغة APL",
+ "description": "مكتبة aioclamd للغة APL. كلمات عربية للغة APL تلف حزمة aioclamd.",
+ "entry": "aioclamd_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aioclamd"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aioclamd"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aioclamd"
 }
