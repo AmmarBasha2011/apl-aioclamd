@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة aioclamd للغة APL
 
 مكتبة aioclamd للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aioclamd`.
